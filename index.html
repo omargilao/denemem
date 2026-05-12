@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L&B Modern Library</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="flex items-center justify-between px-16 py-6 bg-white shadow-sm">
+        <div class="flex items-center space-x-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-blue-600"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>
+            <div class="text-2xl font-bold text-slate-800 tracking-tight">L&B</div>
+        </div>
+        <div class="flex space-x-10 font-medium text-slate-600">
+            <a href="#" class="hover:text-blue-600 transition">Anasayfa</a>
+            <a href="#" class="hover:text-blue-600 transition">Katalog</a>
+            <a href="#" class="hover:text-blue-600 transition">Rezervasyon</a>
+            <a href="#" class="hover:text-blue-600 transition">İletişim</a>
+        </div>
+        <div class="flex space-x-4">
+            <button class="p-2 hover:bg-slate-100 rounded-full transition">🔔</button>
+            <button class="p-2 hover:bg-slate-100 rounded-full transition">👤</button>
+        </div>
+    </nav>
+
+    <section class="container mx-auto px-16 py-16 flex items-center">
+        <div class="w-1/2 pr-12">
+            <h1 class="text-7xl font-extrabold mb-6 leading-[1.1] text-slate-800">
+                Sessizliğin <br/>
+                <span class="text-blue-400">Modern Estetiği</span>
+            </h1>
+            <p class="text-slate-500 mb-10 text-lg max-w-md leading-relaxed">
+                Bilginin küratörlüğünü üstlenen, zihninizi dinlendiren ve verimliliğinizi zirveye taşıyan yeni nesil çalışma alanı.
+            </p>
+            <div class="relative max-w-lg">
+                <input type="text" placeholder="Kitap, yazar veya konu ara..." class="w-full py-5 pl-8 pr-28 bg-slate-100 border-none rounded-2xl focus:ring-2 focus:ring-blue-400" />
+                <button class="absolute right-2 top-2 bottom-2 bg-slate-900 text-white px-10 rounded-xl hover:bg-black transition font-bold text-sm">Ara</button>
+            </div>
+        </div>
+        <div class="w-1/2 relative">
+            <div class="rounded-[40px] overflow-hidden shadow-2xl h-[500px]">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1000" class="w-full h-full object-cover" />
+            </div>
+            <div class="absolute -bottom-8 -left-8 bg-white/90 backdrop-blur-xl p-8 rounded-[30px] shadow-2xl border border-white/50 min-w-[280px]">
+                <div class="flex items-center space-x-3 mb-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>
+                    <span class="font-extrabold text-2xl tracking-tight text-slate-800">L&B</span>
+                </div>
+                <p class="text-sm text-slate-600 font-medium italic">Zihinsel Derinlik ve Odaklanma Sanatı</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mx-auto px-16 py-20">
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <h2 class="text-3xl font-extrabold text-slate-800 mb-2">Öne Çıkan Koleksiyonlar</h2>
+                <p class="text-slate-500 font-medium">Haftanın en çok talep gören eserleri</p>
+            </div>
+            <a href="#" class="text-slate-700 hover:text-blue-600 font-bold flex items-center transition">
+                Tümünü gör <span class="ml-2 text-xl">→</span>
+            </a>
+        </div>
+        
+        <div class="grid grid-cols-4 gap-10">
+            <div class="bg-[#E9EEF5] p-6 rounded-[35px] hover:shadow-xl transition-all group">
+                <div class="aspect-[3/4] rounded-2xl mb-6 shadow-lg overflow-hidden transform group-hover:scale-[1.03] transition duration-300">
+                   <img src="https://img.kitapyurdu.com/v1/getImage/fn:11451000/wh:true/mi:211116" class="w-full h-full object-cover" alt="Balonla Beş Hafta">
+                </div>
+                <h3 class="font-bold text-slate-800 text-center">Balonla Beş Hafta</h3>
+                <p class="text-slate-500 text-center text-sm">Jules Verne</p>
+            </div>
+            <div class="bg-[#E9EEF5] p-6 rounded-[35px] hover:shadow-xl transition-all group">
+                <div class="aspect-[3/4] rounded-2xl mb-6 shadow-lg overflow-hidden transform group-hover:scale-[1.03] transition duration-300">
+                   <img src="https://img.kitapyurdu.com/v1/getImage/fn:104273/wh:true/mi:211116" class="w-full h-full object-cover" alt="Küçük Prens">
+                </div>
+                <h3 class="font-bold text-slate-800 text-center">Küçük Prens</h3>
+                <p class="text-slate-500 text-center text-sm">Antoine de Saint-Exupéry</p>
+            </div>
+            <div class="bg-[#E9EEF5] p-6 rounded-[35px] hover:shadow-xl transition-all group">
+                <div class="aspect-[3/4] rounded-2xl mb-6 shadow-lg overflow-hidden transform group-hover:scale-[1.03] transition duration-300">
+                   <img src="https://img.kitapyurdu.com/v1/getImage/fn:11450998/wh:true/mi:211116" class="w-full h-full object-cover" alt="Dünya'nın Merkezine Yolculuk">
+                </div>
+                <h3 class="font-bold text-slate-800 text-center leading-tight">Dünya'nın Merkezine Yolculuk</h3>
+                <p class="text-slate-500 text-center text-sm">Jules Verne</p>
+            </div>
+            <div class="bg-[#E9EEF5] p-6 rounded-[35px] hover:shadow-xl transition-all group">
+                <div class="aspect-[3/4] rounded-2xl mb-6 shadow-lg overflow-hidden transform group-hover:scale-[1.03] transition duration-300">
+                   <img src="https://img.kitapyurdu.com/v1/getImage/fn:11451010/wh:true/mi:211116" class="w-full h-full object-cover" alt="Yeşil Işın">
+                </div>
+                <h3 class="font-bold text-slate-800 text-center">Yeşil Işın</h3>
+                <p class="text-slate-500 text-center text-sm">Jules Verne</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mx-auto px-16 py-20 flex gap-16">
+        <div class="w-3/5">
+            <h2 class="text-4xl font-extrabold text-slate-800 mb-6">Verimli Çalışma Alanları</h2>
+            <div class="space-y-6 mb-10">
+                <div class="bg-slate-200/50 p-8 rounded-[25px] flex items-center space-x-8">
+                    <div class="bg-slate-800 text-white p-5 rounded-2xl text-3xl">🪑</div>
+                    <div>
+                        <h4 class="font-bold text-xl text-slate-800">Sessiz Masa</h4>
+                        <p class="text-slate-500 font-medium">Bireysel ve derin odaklanma için ideal</p>
+                    </div>
+                </div>
+                <div class="bg-slate-200/50 p-8 rounded-[25px] flex items-center space-x-8">
+                    <div class="bg-slate-800 text-white p-5 rounded-2xl text-3xl">👥</div>
+                    <div>
+                        <h4 class="font-bold text-xl text-slate-800">Grup Odaları</h4>
+                        <p class="text-slate-500 font-medium">Ortak projeler ve beyin fırtınası için ses yalıtımı</p>
+                    </div>
+                </div>
+            </div>
+            <button class="w-full bg-slate-900 text-white py-6 rounded-2xl font-bold text-xl hover:bg-black transition-all shadow-lg">Yer Ayırt</button>
+        </div>
+
+        <div class="w-2/5 bg-[#E9EEF5] p-12 rounded-[50px]">
+            <h3 class="text-3xl font-extrabold mb-10 text-slate-800">Çalışma saatleri</h3>
+            <div class="space-y-6">
+                <div class="flex justify-between font-semibold"><span>Pazartesi</span> <span class="text-slate-500 font-normal">08:00 - 22:00</span></div>
+                <div class="flex justify-between font-semibold"><span>Salı</span> <span class="text-slate-500 font-normal">08:00 - 22:00</span></div>
+                <div class="flex justify-between font-semibold"><span>Çarşamba</span> <span class="text-slate-500 font-normal">08:00 - 22:00</span></div>
+                <div class="flex justify-between font-semibold"><span>Perşembe</span> <span class="text-slate-500 font-normal">08:00 - 22:00</span></div>
+                <div class="flex justify-between font-semibold"><span>Cuma</span> <span class="text-slate-500 font-normal">08:00 - 22:00</span></div>
+                <div class="flex justify-between font-semibold"><span>Haftasonu</span> <span class="text-slate-500 font-normal">08:00 - 22:00</span></div>
+            </div>
+            <div class="mt-12 bg-slate-300/40 p-5 rounded-2xl flex items-center space-x-4 border border-white/50">
+                <div class="w-4 h-4 bg-blue-900 rounded-full animate-pulse"></div>
+                <p class="text-slate-800 font-bold">Şu an açığız. Keyifli okumalar!</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
